@@ -261,3 +261,12 @@ table {
     border: 1px solid var(--theme-table-border);
   }
 }
+
+:root[data-theme="light"] table {
+  background-color: var(--theme-table-bg);
+  border-color: var(--theme-table-border);
+
+  th {
+    border-bottom-color: var(--theme-table-border);
+  }
+}
