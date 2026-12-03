@@ -44,4 +44,4 @@ Outside this YC sample, [Terra Industries](https://www.terraindustries.co/) is o
 
 Who else should I be paying attention to? And what would make more of those other paths viable for Nigerian founders?
 
-*Data: [YC’s public startup directory](https://www.ycombinator.com/companies), fetched on 3 December 2026. The script filters listed office locations for Nigeria, not founder nationality. The table uses YC’s own industry labels. All publicly listed batches and company statuses were included in the count.*
+*Data: [YC’s public startup directory](https://www.ycombinator.com/companies), fetched on 3 December 2026. The [report script](https://github.com/daveads/yc-nigeria-report) filters listed office locations for Nigeria, not founder nationality. The table uses YC’s own industry labels. All publicly listed batches and company statuses were included in the count.*
