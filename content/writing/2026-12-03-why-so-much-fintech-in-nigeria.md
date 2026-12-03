@@ -44,4 +44,16 @@ Outside this YC sample, [Terra Industries](https://www.terraindustries.co/) is o
 
 Who else should I be paying attention to? And what would make more of those other paths viable for Nigerian founders?
 
+## Update:
+
+A friend offered another angle. He suggested that some of the problems I mentioned come with infrastructure constraints that software alone cannot remove. Healthcare and energy involve physical systems, equipment, people and public investment. Building a useful application can be only one part of making those systems work.
+
+He also pointed to purchasing power and the kind of [growth startup investors look for](https://paulgraham.com/growth.html). People can need a service without being able to pay enough to sustain the business providing it. And a useful business may struggle to fit the growth expectations of venture funding, especially when expansion requires substantial physical infrastructure.
+
+His point about software was interesting too: people may be more willing to pay for a service they already need, with software working in the background, than to buy software as a separate product.
+
+Technology still has plenty to contribute in those sectors. This gives me another possible explanation for the concentration: which problems can become viable businesses under the infrastructure, purchasing power and funding conditions founders actually face?
+
+That leaves me with a further question: what would need to change for more of the other problems to support companies that can survive and grow?
+
 *Data: [YC’s public startup directory](https://www.ycombinator.com/companies), fetched on 3 December 2026. The [report script](https://github.com/daveads/yc-nigeria-report) filters listed office locations for Nigeria, not founder nationality. The table uses YC’s own industry labels. All publicly listed batches and company statuses were included in the count.*
