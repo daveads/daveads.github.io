@@ -7,10 +7,12 @@ description = "My lifting numbers by date."
 categories = ["Workout"]
 +++
 
-### 2026-12-03
-| lift | Weight | Reps | 
+### 2026-12-03 - (11th Dec)
+| lift | Weight (kg) | Reps | 
 | --- | ---: | ---: |
-| Squat | 180kg | 
+| Squat | 180 | 1 |
+| Dealift | 210 | 1 |
+| benchpress | 135 | 1 |
 
 <br>
 
