@@ -20,8 +20,8 @@ categories = ["Workout"]
 
 | Lift | Weight(kg) | Reps |
 | --- | ---: | ---: |
-| Deadlift | 200 kg | 2 |
-| Squat | 170 kg | 2 |
-| Bench press | 130 kg | 2 |
+| Deadlift | 200 | 2 |
+| Squat | 170  | 2 |
+| Bench press | 130 | 2 |
 
 Video dumps on [Instagram](https://www.instagram.com/_daveads/).
