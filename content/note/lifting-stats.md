@@ -18,7 +18,7 @@ categories = ["Workout"]
 
 ### 2026-11-21
 
-| Lift | Weight(kg) | Reps |
+| Lift | Weight (kg) | Reps |
 | --- | ---: | ---: |
 | Deadlift | 200 | 2 |
 | Squat | 170  | 2 |
