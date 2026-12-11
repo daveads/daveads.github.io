@@ -24,4 +24,4 @@ categories = ["Workout"]
 | Squat | 170 kg | 2 |
 | Bench press | 130 kg | 2 |
 
-Some lift videos are on [Instagram](https://www.instagram.com/_daveads/).
+video dumps on [Instagram](https://www.instagram.com/_daveads/).
