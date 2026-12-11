@@ -2,7 +2,6 @@
 title = "Humans and AI"
 date = 2026-12-11
 description = "Thinking about AI as a second brain"
-draft = true
 
 [taxonomies]
 categories = ["AI"]
