@@ -11,8 +11,8 @@ categories = ["Workout"]
 | Lift | Weight (kg) | Reps | 
 | --- | ---: | ---: |
 | Squat | 180 | 1 |
-| Dealift | 210 | 1 |
-| benchpress | 135 | 1 |
+| Deadlift | 210 | 1 |
+| Bench press | 135 | 1 |
 
 <br>
 
