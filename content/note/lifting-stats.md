@@ -8,7 +8,7 @@ categories = ["Workout"]
 +++
 
 ### 2026-12-03 - (11th Dec)
-| lift | Weight (kg) | Reps | 
+| Lift | Weight (kg) | Reps | 
 | --- | ---: | ---: |
 | Squat | 180 | 1 |
 | Dealift | 210 | 1 |
@@ -18,10 +18,10 @@ categories = ["Workout"]
 
 ### 2026-11-21
 
-| Lift | Weight | Reps |
+| Lift | Weight(kg) | Reps |
 | --- | ---: | ---: |
 | Deadlift | 200 kg | 2 |
 | Squat | 170 kg | 2 |
 | Bench press | 130 kg | 2 |
 
-video dumps on [Instagram](https://www.instagram.com/_daveads/).
+Video dumps on [Instagram](https://www.instagram.com/_daveads/).
