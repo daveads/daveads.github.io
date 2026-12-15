@@ -4,11 +4,18 @@ template = "about.html"
 path = "about"
 +++
 
-**Name:** Adejumo David Adewale, known Online as Daveads. I write [Things](https://en.wikipedia.org/wiki/Computer_program) that get executed on a [Processor](https://en.wikipedia.org/wiki/Central_processing_unit) and leverage [GPUs](https://en.wikipedia.org/wiki/Graphics_processing_unit), My work transcends conventional boundaries, exploring diverse and captivating areas that pique my interest. [{Creativity && Critical Thinking}](#)
+**Name:** Adejumo David Adewale, known online as Daveads.
+
+I write [things](https://en.wikipedia.org/wiki/Computer_program) that get executed on [processors](https://en.wikipedia.org/wiki/Central_processing_unit) and sometimes leverage [GPUs](https://en.wikipedia.org/wiki/Graphics_processing_unit).
+
+I'm curious about how things work, why they work the way they do, and what we could build from understanding them.
+
+My interests aren't confined to any particular discipline. I enjoy exploring problems from different perspectives and building things around the ideas that emerge.
 
 
-Currently Founder @[Merdra](https://www.merdra.com/)
+[{Creativity && Critical Thinking}](#)
 
+Currently building [Merdra](https://www.merdra.com/)
 
 ```
         ____                            _     
